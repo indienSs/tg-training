@@ -1,0 +1,6 @@
+[fmt]
+printWidth = 100
+
+[lint.rules]
+"curly" = ["error", "all"]
+"no-void" = "error"
